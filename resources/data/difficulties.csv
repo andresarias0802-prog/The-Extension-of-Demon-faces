@@ -1,0 +1,273 @@
+categoria,orden,nombre,archivo,estrellas,estimado
+01_fluffs,1,Free,LongSheet/L_01_001_Free_Fluff.png,22.2,no
+01_fluffs,2,Atlantic,LongSheet/L_01_002_Atlantic_Fluff.png,22.3,no
+01_fluffs,3,Arctic,LongSheet/L_01_003_Arctic_Fluff.png,22.4,no
+01_fluffs,4,Pacific,LongSheet/L_01_004_Pacific_Fluff.png,22.5,no
+01_fluffs,5,Easier,LongSheet/L_01_005_Easier_Fluff.png,22.6,no
+01_fluffs,6,Easy,LongSheet/L_01_006_Easy_Fluff.png,22.7,no
+01_fluffs,7,Simple,LongSheet/L_01_007_Simple_Fluff.png,22.8,no
+01_fluffs,8,Medium,LongSheet/L_01_008_Medium_Fluff.png,22.9,no
+01_fluffs,9,Moderate,LongSheet/L_01_009_Moderate_Fluff.png,23.0,no
+01_fluffs,10,Hard,LongSheet/L_01_010_Hard_Fluff.png,23.1,no
+01_fluffs,11,Tough,LongSheet/L_01_011_Tough_Fluff.png,23.2,no
+01_fluffs,12,Harder,LongSheet/L_01_012_Harder_Fluff.png,23.3,no
+01_fluffs,13,Advanced,LongSheet/L_01_013_Advanced_Fluff.png,23.4,no
+01_fluffs,14,Insane,LongSheet/L_01_014_Insane_Fluff.png,23.5,no
+01_fluffs,15,Crazy,LongSheet/L_01_015_Crazy_Fluff.png,23.6,no
+01_fluffs,16,Extreme,LongSheet/L_01_016_Extreme_Fluff.png,23.7,no
+01_fluffs,17,Remorseless,LongSheet/L_01_017_Remorseless_Fluff.png,23.8,no
+01_fluffs,18,Catastrophic,LongSheet/L_01_018_Catastrophic_Fluff.png,23.82,no
+01_fluffs,19,Cataclysmic,LongSheet/L_01_019_Cataclysmic_Fluff.png,23.83,no
+01_fluffs,20,Kaizo,LongSheet/L_01_020_Kaizo_Fluff.png,23.85,no
+01_fluffs,21,Tusuegra,LongSheet/L_01_021_Tusuegra_Fluff.png,23.9,si
+01_fluffs,22,Radioactive,LongSheet/L_01_022_Radioactive_Fluff.png,23.95,si
+01_fluffs,23,Bygone,LongSheet/L_01_023_Bygone_Fluff.png,24.0,si
+01_fluffs,24,Far-Bygone,LongSheet/L_01_024_Far-Bygone_Fluff.png,24.05,si
+01_fluffs,25,Farther-Bygone,LongSheet/L_01_025_Farther-Bygone_Fluff.png,24.1,si
+01_fluffs,26,Farthest-Bygone,LongSheet/L_01_026_Farthest-Bygone_Fluff.png,24.15,si
+02_terrorishes,1,Terrorish Prejudicial 1,LongSheet/L_02_001_Terrorish_Prejudicial_1.png,0.5,si
+02_terrorishes,2,Terrorish Pushover,LongSheet/L_02_002_Terrorish_Pushover.png,25.0,si
+02_terrorishes,3,Terrorish Cinch,LongSheet/L_02_003_Terrorish_Cinch.png,25.05,si
+02_terrorishes,4,Terrorish Ambassadorial,LongSheet/L_02_004_Terrorish_Ambassadorial.png,25.1,si
+02_terrorishes,5,Terrorish Inexpertness,LongSheet/L_02_005_Terrorish_Inexpertness.png,25.15,si
+02_terrorishes,6,Terrorish Expertness,LongSheet/L_02_006_Terrorish_Expertness.png,25.2,si
+02_terrorishes,7,Terrorish Compound,LongSheet/L_02_007_Terrorish_Compound.png,25.25,si
+02_terrorishes,8,Terrorish Neturally,LongSheet/L_02_008_Terrorish_Neturally.png,25.3,si
+02_terrorishes,9,Terrorish Moody,LongSheet/L_02_009_Terrorish_Moody.png,25.35,si
+02_terrorishes,10,Terrorish Harsh,LongSheet/L_02_010_Terrorish_Harsh.png,25.4,si
+02_terrorishes,11,Terrorish Perplexing,LongSheet/L_02_011_Terrorish_Perplexing.png,25.45,si
+02_terrorishes,12,Terrorish Harshful,LongSheet/L_02_012_Terrorish_Harshful.png,25.5,si
+02_terrorishes,13,Terrorish Approximated,LongSheet/L_02_013_Terrorish_Approximated.png,25.55,si
+02_terrorishes,14,Terrorish Incomprehensible,LongSheet/L_02_014_Terrorish_Incomprehensible.png,25.6,si
+02_terrorishes,15,Terrorish Crude,LongSheet/L_02_015_Terrorish_Crude.png,25.65,si
+02_terrorishes,16,Terrorish Consummate,LongSheet/L_02_016_Terrorish_Consummate.png,25.7,si
+02_terrorishes,17,Terrorish Inexorable,LongSheet/L_02_017_Terrorish_Inexorable.png,25.75,si
+02_terrorishes,18,Terrorish Prejudicial,LongSheet/L_02_018_Terrorish_Prejudicial.png,25.8,si
+02_terrorishes,19,Terrorish Disconvenience,LongSheet/L_02_019_Terrorish_Disconvenience.png,25.85,si
+02_terrorishes,20,Terrorish Hellbound,LongSheet/L_02_020_Terrorish_Hellbound.png,25.9,si
+02_terrorishes,21,Terrorish Invulnerable,LongSheet/L_02_021_Terrorish_Invulnerable.png,25.95,si
+02_terrorishes,22,Terrorish Radioactive,LongSheet/L_02_022_Terrorish_Radioactive.png,26.0,si
+03_astronomics,1,Heavenly^3 Easy Demon,LongSheet/L_03_001_Heavenly^3_Easy_Demon.png,21.1,si
+03_astronomics,2,Heavenly^3 Medium Demon,LongSheet/L_03_002_Heavenly^3_Medium_Demon.png,21.2,si
+03_astronomics,3,Heavenly^3 Hard Demon,LongSheet/L_03_003_Heavenly^3_Hard_Demon.png,21.3,si
+03_astronomics,4,Heavenly^3 Insane Demon,LongSheet/L_03_004_Heavenly^3_Insane_Demon.png,21.4,si
+03_astronomics,5,Heavenly^3 Extreme Demon,LongSheet/L_03_005_Heavenly^3_Extreme_Demon.png,21.5,si
+04_endlesses,1,Heavenly^2 Empyrean Demon,LongSheet/L_04_001_Heavenly^2_Empyrean_Demon.png,21.0,si
+04_endlesses,2,Heavenly? Easy Demon,LongSheet/L_04_002_Heavenly?_Easy_Demon.png,21.1,si
+04_endlesses,3,Heavenly Heavenly Medium Demon,LongSheet/L_04_003_Heavenly_Heavenly_Medium_Demon.png,21.2,si
+04_endlesses,4,Heavenly Heavenly Hard Demon,LongSheet/L_04_004_Heavenly_Heavenly_Hard_Demon.png,21.3,si
+04_endlesses,5,Heavenly Heavenly Insane Demon,LongSheet/L_04_005_Heavenly_Heavenly_Insane_Demon.png,21.4,si
+04_endlesses,6,Heavenly Heavenly Extreme Demon,LongSheet/L_04_006_Heavenly_Heavenly_Extreme_Demon.png,21.5,si
+06_joyfuls,1,Empyrean,LongSheet/L_06_001_Empyrean_Demon_-_NT2025.png,21.00625,no
+06_joyfuls,2,Heavenly Golden,LongSheet/L_06_002_Heavenly_Golden_Demon_-_NT2026.png,21.006375,no
+06_joyfuls,3,Heavenly Thrilling,LongSheet/L_06_003_Heavenly_Thrilling_Demon_-_NT2025.png,21.0065,no
+06_joyfuls,4,Cherubic,LongSheet/L_06_004_Cherubic_Demon_-_NT2026.png,21.006625,no
+06_joyfuls,5,Heavenly Comfortable,LongSheet/L_06_005_Heavenly_Comfortable_Demon_-_NT2025.png,21.00675,no
+06_joyfuls,6,Heavenly Sweet,LongSheet/L_06_006_Heavenly_Sweet_Demon_-_NT2026.png,21.006875,no
+06_joyfuls,7,Sacred,LongSheet/L_06_007_Sacred_Demon_-_NT2025.png,21.007,no
+06_joyfuls,8,Sanctified,LongSheet/L_06_008_Sanctified_Demon_-_NT2026.png,21.007125,no
+06_joyfuls,9,Spiritual,LongSheet/L_06_009_Spiritual_Demon_-_NT2025.png,21.00725,no
+06_joyfuls,10,Heavenly Joyful,LongSheet/L_06_010_Heavenly_Joyful_Demon_-_NT2026.png,21.007375,no
+06_joyfuls,11,Heavenly Significant,LongSheet/L_06_011_Heavenly_Significant_Demon_-_NT2025.png,21.0075,no
+06_joyfuls,12,Devoted,LongSheet/L_06_012_Devoted_Demon_-_NT2026.png,21.007625,no
+06_joyfuls,13,Celestial,LongSheet/L_06_013_Celestial_Demon_-_NT2025.png,21.008,no
+06_joyfuls,14,Venerated,LongSheet/L_06_014_Venerated_Demon_-_NT2026.png,21.008125,no
+06_joyfuls,15,Bilithesome,LongSheet/L_06_015_Bilithesome_Demon_-_NT2025.png,21.00825,no
+06_joyfuls,16,Thriving,LongSheet/L_06_016_Thriving_Demon_-_NT2026.png,21.008375,no
+06_joyfuls,17,Saintful,LongSheet/L_06_017_Saintful_Demon_-_NT2025.png,21.0085,no
+06_joyfuls,18,Whimsical,LongSheet/L_06_018_Whimsical_Demon_-_NT2025.png,21.008625,no
+06_joyfuls,19,Deity,LongSheet/L_06_019_Deity_Demon_-_NT2025.png,21.00875,no
+06_joyfuls,20,Adventurous,LongSheet/L_06_020_Adventurous_Demon_-_NT2026.png,21.008875,no
+06_joyfuls,21,Divine,LongSheet/L_06_021_Divine_Demon_-_NT2026.png,21.009,no
+06_joyfuls,22,Divinity,LongSheet/L_06_022_Divinity_Demon_-_NT2025.png,21.009,no
+06_joyfuls,23,Gracious,LongSheet/L_06_023_Gracious_Demon_-_NT2026.png,21.009125,no
+06_joyfuls,24,Faithful,LongSheet/L_06_024_Faithful_Demon_-_NT2025.png,21.00925,no
+06_joyfuls,25,Deific Demon - NT2026,LongSheet/L_06_025_Deific_Demon_-_NT2026.png,21.0093,si
+06_joyfuls,26,Ethereal,LongSheet/L_06_026_Ethereal_Demon_-_NT2025.png,21.0095,no
+06_joyfuls,27,Deific Demon - NT2026 1,LongSheet/L_06_027_Deific_Demon_-_NT2026_1.png,21.0096,si
+06_joyfuls,28,Righteous,LongSheet/L_06_028_Righteous_Demon.png,21.009625,no
+06_joyfuls,29,Frolicking,LongSheet/L_06_029_Frolicking_Demon_-_NT2025.png,21.00975,no
+06_joyfuls,30,Holy-Heavenly,LongSheet/L_06_030_Holy-Heavenly_Demon.png,21.009875,no
+06_joyfuls,31,Reveling Demon - NT2025,LongSheet/L_06_031_Reveling_Demon_-_NT2025.png,21.0099,si
+07_basics,1,Advantageous,LongSheet/L_07_001_Advantageous_Demon_-_MrSpecter_-_v2.png,21.01,no
+07_basics,2,Heavenly,LongSheet/L_07_002_Heavenly_Demon_-_NT2026_-_v2.png,21.015,no
+07_basics,3,Bliss,LongSheet/L_07_003_Bliss_Demon_-_MrSpecter_-_v2.png,21.02,no
+07_basics,4,Paradise,LongSheet/L_07_004_Paradise_Demon_-_MrSpecter_-_v2.png,21.03,no
+07_basics,5,Peaceful,LongSheet/L_07_005_Peaceful_Demon_-_MrSpecter_-_v2.png,21.04,no
+07_basics,6,Dreamy,LongSheet/L_07_006_Dreamy_Demon_27s_Version.png,21.05,no
+07_basics,7,Joyous,LongSheet/L_07_007_Joyous_Demon_-_MrSpecter_-_v2.png,21.06,no
+07_basics,8,Instant,LongSheet/L_07_008_Instant_Demon_-_MrSpecter.png,21.07,no
+07_basics,9,Ecstatic,LongSheet/L_07_009_Ecstatic_Demon_-_MrSpecter_-_v2.png,21.08,no
+07_basics,10,Epic,LongSheet/L_07_010_Epic_Demon_-_MrSpecter.png,21.09,no
+07_basics,11,Straightforward,LongSheet/L_07_011_Straightforward_Demon_-_MrSpecter_-_v2.png,21.1,no
+07_basics,12,Sane,LongSheet/L_07_012_Sane_Demon_-_MrSpecter_-_v2.png,21.125,no
+07_basics,13,Minimal,LongSheet/L_07_013_Minimal_Demon_-_MrSpecter_-_v2.png,21.25,no
+07_basics,14,Smart,LongSheet/L_07_014_Smart_Demon_-_MrSpecter.png,21.375,no
+07_basics,15,Babying,LongSheet/L_07_015_Babying_Demon_-_MrSpecter_-_v2.png,21.625,no
+07_basics,16,Cakewalk,LongSheet/L_07_016_Cakewalk_Demon_-_MrSpecter.png,21.75,no
+07_basics,17,Between Extreme Demon And Legendary Demon,LongSheet/L_07_017_Between_Extreme_Demon_And_Legendary_Demon.png,21.8217,si
+07_basics,18,Bounteous,LongSheet/L_07_018_Bounteous_Demon_-_MrSpecter.png,21.875,no
+07_basics,19,Atlantic,LongSheet/L_07_019_Atlantic_Demon.png,22.0,no
+07_basics,20,Antarctic,LongSheet/L_07_020_Antarctic_Demon.png,22.5,no
+07_basics,21,Between Illogical Demon And Extreme Demon,LongSheet/L_07_021_Between_Illogical_Demon_And_Extreme_Demon.png,22.6435,si
+07_basics,22,Oceanic,LongSheet/L_07_022_Oceanic_Demon.png,22.75,no
+07_basics,23,Arctic,LongSheet/L_07_023_Arctic_Demon_27s_Take.png,23.0,no
+07_basics,24,Between Insane Demon And Perplexing Demon,LongSheet/L_07_024_Between_Insane_Demon_And_Perplexing_Demon.png,23.4652,si
+07_basics,25,Easiest,LongSheet/L_07_025_Easiest_Demon.png,23.75,no
+07_basics,26,Pacific,LongSheet/L_07_026_Pacific_Demon_27s_Version.png,24.0,no
+07_basics,27,Softer,LongSheet/L_07_027_Softer_Demon_29.png,24.25,no
+07_basics,28,Entertaining Demon - MrSpecter,LongSheet/L_07_028_Entertaining_Demon_-_MrSpecter.png,24.287,si
+07_basics,29,Soft,LongSheet/L_07_029_Soft_Demon_29.png,24.75,no
+07_basics,30,Smooth,LongSheet/L_07_030_Smooth_Demon_29.png,24.875,no
+07_basics,31,Easy,LongSheet/L_07_031_Easy_Demon_-_Wolfcube.png,25.0,no
+07_basics,32,Excruciating Demon - MrSpecter,LongSheet/L_07_032_Excruciating_Demon_-_MrSpecter.png,25.1087,si
+07_basics,33,Docile,LongSheet/L_07_033_Docile_Demon.png,25.25,no
+07_basics,34,Facile,LongSheet/L_07_034_Facile_Demon_29.png,25.5,no
+07_basics,35,Friendly,LongSheet/L_07_035_Friendly_Demon.png,25.75,no
+07_basics,36,Expert Demon - MrSpecter,LongSheet/L_07_036_Expert_Demon_-_MrSpecter.png,25.9304,si
+07_basics,37,Simple,LongSheet/L_07_037_Simple_Demon_27s_Take.png,26.0,no
+07_basics,38,Practical,LongSheet/L_07_038_Practical_Demon.png,26.25,no
+07_basics,39,Basic,LongSheet/L_07_039_Basic_Demon.png,26.5,no
+07_basics,40,Rare,LongSheet/L_07_040_Rare_Demon.png,26.625,no
+07_basics,41,Gulf Demon,LongSheet/L_07_041_Gulf_Demon.png,26.7522,si
+07_basics,42,Quotidian,LongSheet/L_07_042_Quotidian_Demon_29.png,26.875,no
+07_basics,43,Casual,LongSheet/L_07_043_Casual_Demon.png,27.25,no
+07_basics,44,Mild,LongSheet/L_07_044_Mild_Demon_-_MrSpecter.png,27.5,no
+07_basics,45,Instinctive Demon - MrSpecter,LongSheet/L_07_045_Instinctive_Demon_-_MrSpecter.png,27.5739,si
+07_basics,46,Intermediate,LongSheet/L_07_046_Intermediate_Demon_29.png,27.75,no
+07_basics,47,Medium,LongSheet/L_07_047_Medium_Demon_-_Wolfcube.png,28.0,no
+07_basics,48,Novice,LongSheet/L_07_048_Novice_Demon.png,28.25,no
+07_basics,49,Legendary Demon 29,LongSheet/L_07_049_Legendary_Demon_29.png,28.3957,si
+07_basics,50,Mediocre,LongSheet/L_07_050_Mediocre_Demon_29.png,28.5,no
+07_basics,51,Theoretical,LongSheet/L_07_051_Theoretical_Demon.png,28.75,no
+07_basics,52,Frenzy,LongSheet/L_07_052_Frenzy_Demon.png,29.125,no
+07_basics,53,Madness Demon - MrSpecter,LongSheet/L_07_053_Madness_Demon_-_MrSpecter.png,29.2174,si
+07_basics,54,Firm,LongSheet/L_07_054_Firm_Demon_29.png,29.25,no
+07_basics,55,Tough,LongSheet/L_07_055_Tough_Demon.png,29.5,no
+07_basics,56,Challenging,LongSheet/L_07_056_Challenging_Demon_-_MrSpecter.png,29.75,no
+07_basics,57,Hard,LongSheet/L_07_057_Hard_Demon_-_Wolfcube.png,30.0,no
+07_basics,58,Master Demon - MrSpecter,LongSheet/L_07_058_Master_Demon_-_MrSpecter.png,30.0391,si
+07_basics,59,Exigent,LongSheet/L_07_059_Exigent_Demon.png,30.25,no
+07_basics,60,Difficult,LongSheet/L_07_060_Difficult_Demon_-_MrSpecter.png,30.5,no
+07_basics,61,Complex,LongSheet/L_07_061_Complex_Demon.png,30.75,no
+07_basics,62,Mayhem Demon,LongSheet/L_07_062_Mayhem_Demon.png,30.8609,si
+07_basics,63,Advanced,LongSheet/L_07_063_Advanced_Demon.png,31.0,no
+07_basics,64,Lousy,LongSheet/L_07_064_Lousy_Demon.png,31.25,no
+07_basics,65,Hardest,LongSheet/L_07_065_Hardest_Demon_29.png,31.5,no
+07_basics,66,Moderate Demon 27s Take,LongSheet/L_07_066_Moderate_Demon_27s_Take.png,31.6826,si
+07_basics,67,Hostile,LongSheet/L_07_067_Hostile_Demon.png,31.75,no
+07_basics,68,Harder,LongSheet/L_07_068_Harder_Demon_-_Wolfcube.png,32.0,no
+07_basics,69,Ominous Demon - MrSpecter,LongSheet/L_07_069_Ominous_Demon_-_MrSpecter.png,32.5043,si
+07_basics,70,Skillful Demon,LongSheet/L_07_070_Skillful_Demon.png,33.3261,si
+07_basics,71,Insane,LongSheet/L_07_071_Insane_Demon_-_Wolfcube.png,34.0,no
+07_basics,72,Softest Demon,LongSheet/L_07_072_Softest_Demon.png,34.1478,si
+07_basics,73,Intense,LongSheet/L_07_073_Intense_Demon.png,34.25,no
+07_basics,74,Perplexing,LongSheet/L_07_074_Perplexing_Demon_29.png,34.75,no
+07_basics,75,Strict Demon,LongSheet/L_07_075_Strict_Demon.png,34.9696,si
+07_basics,76,Crazy,LongSheet/L_07_076_Crazy_Demon_27s_Take.png,35.0,no
+07_basics,77,Cruel,LongSheet/L_07_077_Cruel_Demon_29.png,35.25,no
+07_basics,78,Tedious Demon,LongSheet/L_07_078_Tedious_Demon.png,35.7913,si
+07_basics,79,Extreme,LongSheet/L_07_079_Extreme_Demon_-_Wolfcube.png,36.0,no
+07_basics,80,Illogical,LongSheet/L_07_080_Illogical_Demon.png,36.125,no
+07_basics,81,Ridiculous,LongSheet/L_07_081_Ridiculous_Demon_29.png,36.25,no
+07_basics,82,Painful,LongSheet/L_07_082_Painful_Demon_29.png,36.5,no
+07_basics,83,Torment Demon,LongSheet/L_07_083_Torment_Demon.png,36.613,si
+07_basics,84,Absurd,LongSheet/L_07_084_Absurd_Demon.png,36.75,no
+07_basics,85,Cataclysmic,LongSheet/L_07_085_Cataclysmic_Demon_27s_Version.png,37.0,no
+07_basics,86,Remorseless,LongSheet/L_07_086_Remorseless_Demon.png,37.0,no
+07_basics,87,Relentless,LongSheet/L_07_087_Relentless_Demon_29.png,37.25,no
+07_basics,88,Tricky Demon,LongSheet/L_07_088_Tricky_Demon.png,37.4348,si
+07_basics,89,Agonizing,LongSheet/L_07_089_Agonizing_Demon_29.png,37.5,no
+07_basics,90,Strenuous,LongSheet/L_07_090_Strenuous_Demon.png,37.875,no
+07_basics,91,Catastrophic,LongSheet/L_07_091_Catastrophic_Demon_-_Wolfcube.png,38.0,no
+07_basics,92,Kaizo,LongSheet/L_07_092_Kaizo_Demon.png,38.25,no
+07_basics,93,Vicious Demon,LongSheet/L_07_093_Vicious_Demon.png,38.2565,si
+07_basics,94,Tusuegra,LongSheet/L_07_094_Tusuegra_Demon_27s_Version.png,39.0,no
+07_basics,95,WC Free Demon,LongSheet/L_07_095_WC_Free_Demon.png,39.0783,si
+08_toxics,1,Buffed-Tusuegra,LongSheet/L_08_001_Buffed-Tusuegra_Demon.png,39.05,no
+08_toxics,2,Fire,LongSheet/L_08_002_Fire_Demon.png,39.15,no
+08_toxics,3,Magma,LongSheet/L_08_003_Magma_Demon_29.png,39.2,no
+08_toxics,4,Volcano,LongSheet/L_08_004_Volcano_Demon.png,39.25,no
+08_toxics,5,Lava,LongSheet/L_08_005_Lava_Demon.png,39.3,no
+08_toxics,6,Infernal,LongSheet/L_08_006_Infernal_Demon.png,39.4,no
+08_toxics,7,Virtuality,LongSheet/L_08_007_Virtuality_Demon.png,39.45,no
+08_toxics,8,Deserted,LongSheet/L_08_008_Deserted_Demon.png,39.55,no
+08_toxics,9,Heating,LongSheet/L_08_009_Heating_Demon_29.png,39.6,no
+08_toxics,10,Storm,LongSheet/L_08_010_Storm_Demon.png,39.65,no
+08_toxics,11,Electro,LongSheet/L_08_011_Electro_Demon.png,39.75,no
+08_toxics,12,Thunder,LongSheet/L_08_012_Thunder_Demon.png,39.8,no
+08_toxics,13,Acid,LongSheet/L_08_013_Acid_Demon.png,39.85,no
+08_toxics,14,Radiated,LongSheet/L_08_014_Radiated_Demon.png,39.95,no
+08_toxics,15,Toxic,LongSheet/L_08_015_Toxic_Demon.png,40.0,no
+08_toxics,16,Cybernetic,LongSheet/L_08_016_Cybernetic_Demon.png,40.0275,no
+08_toxics,17,Radioactive,LongSheet/L_08_017_Radioactive_Demon.png,40.0546,no
+08_toxics,18,Snowy,LongSheet/L_08_018_Snowy_Demon.png,40.082,no
+08_toxics,19,Frost,LongSheet/L_08_019_Frost_Demon_29.png,40.1095,no
+08_toxics,20,Water,LongSheet/L_08_020_Water_Demon.png,40.135,no
+08_toxics,21,Windy,LongSheet/L_08_021_Windy_Demon.png,40.164,no
+08_toxics,22,Ocean,LongSheet/L_08_022_Ocean_Demon.png,40.1915,no
+08_toxics,23,Aquatic,LongSheet/L_08_023_Aquatic_Demon.png,40.2186,no
+08_toxics,24,Cosmic,LongSheet/L_08_024_Cosmic_Demon.png,40.246,no
+08_toxics,25,Dangerous,LongSheet/L_08_025_Dangerous_Demon.png,40.3006,no
+08_toxics,26,Poison Demon 29,LongSheet/L_08_026_Poison_Demon_29.png,40.3171,si
+08_toxics,27,Venomous,LongSheet/L_08_027_Venomous_Demon.png,40.328,no
+08_toxics,28,Soapy white-blend Demon,LongSheet/L_08_028_Soapy_white-blend_Demon.png,40.3343,si
+08_toxics,29,Ultimate Demon 29,LongSheet/L_08_029_Ultimate_Demon_29.png,40.3514,si
+08_toxics,30,Floral,LongSheet/L_08_030_Floral_Demon.png,40.3585,no
+08_toxics,31,White Demon,LongSheet/L_08_031_White_Demon.png,40.3686,si
+08_toxics,32,Psychic,LongSheet/L_08_032_Psychic_Demon.png,40.3825,no
+08_toxics,33,¼ Soapy white-blend Demon,LongSheet/L_08_033_¼_Soapy_white-blend_Demon.png,40.3857,si
+08_toxics,34,¾ Soapy white-blend Demon,LongSheet/L_08_034_¾_Soapy_white-blend_Demon.png,40.4029,si
+08_toxics,35,Soapy,LongSheet/L_08_035_Soapy_Demon.png,40.41,no
+08_toxics,36,Raptor,LongSheet/L_08_036_Raptor_Demon.png,40.425,no
+09_grandpa,1,Son,LongSheet/L_09_001_Son_Demon_-_MythicBurrito.png,40.5,no
+09_grandpa,2,Patron,LongSheet/L_09_002_Patron_Demon.png,40.85,no
+09_grandpa,3,Uncle,LongSheet/L_09_003_Uncle_Demon_29.png,40.875,no
+09_grandpa,4,Grandpa,LongSheet/L_09_004_Grandpa_Demon.png,41.0,no
+09_grandpa,5,Great Grandpa,LongSheet/L_09_005_Great_Grandpa_Demon.png,42.0,no
+09_grandpa,6,Great Great Grandpa,LongSheet/L_09_006_Great_Great_Grandpa_Demon.png,43.0,no
+09_grandpa,7,Great Great Great Grandpa,LongSheet/L_09_007_Great_Great_Great_Grandpa_Demon_29.png,44.0,no
+09_grandpa,8,Great Great Great Great Grandpa,LongSheet/L_09_008_Great_Great_Great_Great_Grandpa_Demon_29.png,45.0,no
+09_grandpa,9,Great Great Great Great Great Grandpa,LongSheet/L_09_009_Great_Great_Great_Great_Great_Grandpa_Demon_29.png,46.0,no
+09_grandpa,10,Great Great Great Great Great Great Grandpa,LongSheet/L_09_010_Great_Great_Great_Great_Great_Great_Grandpa_Demon_29.png,47.0,no
+09_grandpa,11,Great Great Great Great Great Great Great Grandpa,LongSheet/L_09_011_Great_Great_Great_Great_Great_Great_Great_Grandpa_Demon_29.png,48.0,no
+09_grandpa,12,Between Grandpa Demon and Great Grandpa Demon,LongSheet/L_09_012_Between_Grandpa_Demon_and_Great_Grandpa_Demon.png,48.675,si
+09_grandpa,13,Great Great Great Great Great Great Great Great Grandpa,LongSheet/L_09_013_Great_Great_Great_Great_Great_Great_Great_Great_Grandpa_Demon.png,49.0,no
+09_grandpa,14,Between Great Grandpa Demon and Great Great Grandpa Demon,LongSheet/L_09_014_Between_Great_Grandpa_Demon_and_Great_Great_Grandpa_Demon.png,49.85,si
+09_grandpa,15,Great Great Great Great Great Great Great Great Great Grandpa,LongSheet/L_09_015_Great_Great_Great_Great_Great_Great_Great_Great_Great_Grandpa_Demon.png,50.0,no
+09_grandpa,16,Great^11 Grandpa Demon,LongSheet/L_09_016_Great^11_Grandpa_Demon.png,51.025,si
+09_grandpa,17,Great^12 Grandpa Demon,LongSheet/L_09_017_Great^12_Grandpa_Demon.png,52.2,si
+09_grandpa,18,Great^13 Grandpa Demon,LongSheet/L_09_018_Great^13_Grandpa_Demon.png,53.375,si
+09_grandpa,19,Great^14 Grandpa Demon,LongSheet/L_09_019_Great^14_Grandpa_Demon.png,54.55,si
+09_grandpa,20,Great^15 Grandpa Demon,LongSheet/L_09_020_Great^15_Grandpa_Demon.png,55.725,si
+09_grandpa,21,Great^16 Grandpa Demon,LongSheet/L_09_021_Great^16_Grandpa_Demon.png,56.9,si
+09_grandpa,22,Great^17 Grandpa Demon,LongSheet/L_09_022_Great^17_Grandpa_Demon.png,58.075,si
+09_grandpa,23,Great^18 Grandpa Demon,LongSheet/L_09_023_Great^18_Grandpa_Demon.png,59.25,si
+09_grandpa,24,Great^19 Grandpa Demon,LongSheet/L_09_024_Great^19_Grandpa_Demon.png,60.425,si
+09_grandpa,25,Great^20 Grandpa Demon,LongSheet/L_09_025_Great^20_Grandpa_Demon.png,61.6,si
+09_grandpa,26,Great^21 Grandpa Demon,LongSheet/L_09_026_Great^21_Grandpa_Demon.png,62.775,si
+09_grandpa,27,Great^22 Grandpa Demon,LongSheet/L_09_027_Great^22_Grandpa_Demon.png,63.95,si
+09_grandpa,28,Great^23 Grandpa Demon,LongSheet/L_09_028_Great^23_Grandpa_Demon.png,65.125,si
+09_grandpa,29,Great^24 Grandpa Demon,LongSheet/L_09_029_Great^24_Grandpa_Demon.png,66.3,si
+09_grandpa,30,Great^25 Grandpa Demon,LongSheet/L_09_030_Great^25_Grandpa_Demon.png,67.475,si
+09_grandpa,31,Great^26 Grandpa Demon - REAL,LongSheet/L_09_031_Great^26_Grandpa_Demon_-_REAL.png,68.65,si
+09_grandpa,32,Great Great Great Great Great Great Great Great Great Great Grandpa Demon,LongSheet/L_09_032_Great_Great_Great_Great_Great_Great_Great_Great_Great_Great_Grandpa_Demon.png,69.825,si
+05_heavenlies,1,Boundless Demon - NT2025,LongSheet/L_05_001_Boundless_Demon_-_NT2025.png,21.0005,si
+05_heavenlies,2,Eternal Demon - NT2025,LongSheet/L_05_002_Eternal_Demon_-_NT2025.png,21.001,si
+05_heavenlies,3,Heavenly Simple Demon - NT2026,LongSheet/L_05_003_Heavenly_Simple_Demon_-_NT2026.png,21.002,si
+05_heavenlies,4,Heavenly Tough Demon - NT2026,LongSheet/L_05_004_Heavenly_Tough_Demon_-_NT2026.png,21.0025,si
+05_heavenlies,5,Heavenly Zen Demon,LongSheet/L_05_005_Heavenly_Zen_Demon.png,21.003,si
+05_heavenlies,6,Infinite-Cataclysmic Demon - NT2025,LongSheet/L_05_006_Infinite-Cataclysmic_Demon_-_NT2025.png,21.0035,si
+05_heavenlies,7,Infinite-Catastrophic Demon - NT2025,LongSheet/L_05_007_Infinite-Catastrophic_Demon_-_NT2025.png,21.004,si
+05_heavenlies,8,Infinite-Free Demon - NT2025,LongSheet/L_05_008_Infinite-Free_Demon_-_NT2025.png,21.0045,si
+05_heavenlies,9,Heavenly Advanced Demon - NT2026,LongSheet/L_05_009_Heavenly_Moderate_Demon_-_NT2026.png,21.005375,no
+05_heavenlies,10,Infinite-Kaizo Demon - NT2025,LongSheet/L_05_010_Infinite-Kaizo_Demon_-_NT2025.png,21.0055,si
+05_heavenlies,11,Infinite-Medium Demon - NT2025,LongSheet/L_05_011_Infinite-Medium_Demon_-_NT2025.png,21.006,si
+05_heavenlies,12,Grand Demon,LongSheet/L_05_012_Infinite-Grandpa_Demon_-_NT2025.png,21.0062,no
+05_heavenlies,13,Infinite-Toxic Demon - NT2025,LongSheet/L_05_013_Infinite-Toxic_Demon_-_NT2025.png,21.0065,si
+05_heavenlies,14,Infinite-Tusuegra Demon - NT2025,LongSheet/L_05_014_Infinite-Tusuegra_Demon_-_NT2025.png,21.007,si
+05_heavenlies,15,Infinity Demon - NT2025,LongSheet/L_05_015_Infinity_Demon_-_NT2025.png,21.0075,si
+05_heavenlies,16,Limitless Demon - NT2025,LongSheet/L_05_016_Limitless_Demon_-_NT2025.png,21.008,si
+05_heavenlies,17,Scratchless Demon - NT2025,LongSheet/L_05_017_Scratchless_Demon_-_NT2025.png,21.0085,si
+05_heavenlies,18,Timeless Demon - NT2025,LongSheet/L_05_018_Timeless_Demon_-_NT2025.png,21.009,si
+05_heavenlies,19,Unlimited Demon - NT2025,LongSheet/L_05_019_Unlimited_Demon_-_NT2025.png,21.0095,si

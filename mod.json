@@ -1,0 +1,94 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "android": "2.2091",
+        "win": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "version": "v0.1.0",
+    "id": "yoshired2303.demonsexpansion",
+    "name": "Demons Expansion",
+    "developer": "yoshired2303",
+    "description": "Unofficial spin-off of Demons In Between.",
+    "api": {
+        "include": [
+            "include/*.hpp"
+        ]
+    },
+    "dependencies": {
+        "geode.node-ids": ">=v1.1.0"
+    },
+    "resources": {
+        "spritesheets": {
+            "DE_LongSheet": [
+                "resources/LongSheet/*.png"
+            ],
+            "DE_ShortSheet": [
+                "resources/ShortSheet/*.png"
+            ],
+            "DE_LegendaryLongSheet": [
+                "resources/LegendaryLongSheet/*.png"
+            ],
+            "DE_LegendaryShortSheet": [
+                "resources/LegendaryShortSheet/*.png"
+            ],
+            "DE_MythicLongSheet": [
+                "resources/MythicLongSheet/*.png"
+            ],
+            "DE_MythicShortSheet": [
+                "resources/MythicShortSheet/*.png"
+            ]
+        },
+        "files": [
+            "resources/data/*.csv"
+        ]
+    },
+    "settings": {
+        "enable-difficulties": {
+            "name": "Enable Demon Difficulties",
+            "description": "Whether or not to enable the additional demon difficulties.",
+            "type": "bool",
+            "default": true
+        },
+        "enable-legendary": {
+            "name": "Enable Legendary Textures",
+            "description": "Whether or not to enable the legendary difficulty textures.",
+            "type": "bool",
+            "default": true
+        },
+        "enable-mythic": {
+            "name": "Enable Mythic Textures",
+            "description": "Whether or not to enable the mythic difficulty textures.",
+            "type": "bool",
+            "default": true
+        },
+        "gddp-integration-override": {
+            "name": "GDDP Override",
+            "description": "Whether or not to override the GDDP difficulties.",
+            "type": "bool",
+            "default": false
+        },
+        "grandpa-demon-override": {
+            "name": "Grandpa Demon Override",
+            "description": "Whether or not to override the Grandpa Demon difficulties.",
+            "type": "bool",
+            "default": false
+        },
+        "enable-demon-breakdown": {
+            "name": "Enable Demon Breakdown",
+            "description": "Whether or not to enable the demon breakdown in your profile.",
+            "type": "bool",
+            "default": true
+        }
+    },
+    "links": {
+        "source": "https://github.com/andresarias0802-prog/The-Demons-Expansion"
+    },
+    "tags": [
+        "content",
+        "enhancement",
+        "interface",
+        "online"
+    ]
+}
